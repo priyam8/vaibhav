@@ -13,7 +13,7 @@ const Collaborations = () => {
     <section
       data-testid={COLLAB_ID.root}
       id="collabs"
-      className="relative py-28 md:py-36 overflow-hidden"
+      className="section-light relative py-28 md:py-36 overflow-hidden"
     >
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 mb-14 md:mb-20">
         <div className="grid lg:grid-cols-2 gap-10 items-end">

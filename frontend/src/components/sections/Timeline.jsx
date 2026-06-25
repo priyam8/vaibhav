@@ -9,7 +9,7 @@ const Timeline = () => {
     <section
       data-testid={TIMELINE_ID.root}
       id="timeline"
-      className="relative py-28 md:py-36 px-6 md:px-12"
+      className="section-light relative py-28 md:py-36 px-6 md:px-12"
     >
       <div className="max-w-[1440px] mx-auto">
         <div className="mb-16 md:mb-24">

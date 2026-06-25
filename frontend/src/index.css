@@ -185,6 +185,24 @@ body {
 .reel-snap {
     scroll-snap-type: y mandatory;
     scrollbar-width: none;
+@keyframes drift {
+    0% { transform: translate(0, 0); opacity: 0; }
+    10% { opacity: 1; }
+    100% { transform: translate(var(--dx), var(--dy)); opacity: 0; }
+}
+
+/* Lighten global vignette so light sections don't darken too much */
+.vignette {
+    background: radial-gradient(ellipse at center, transparent 65%, rgba(3, 3, 5, 0.3) 100%);
+}
+
+/* Nav that stays visible over BOTH dark and light sections */
+.nav-glass-dark {
+    background: rgba(10, 10, 12, 0.7);
+    backdrop-filter: blur(28px) saturate(160%);
+    -webkit-backdrop-filter: blur(28px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
 }
 .reel-snap::-webkit-scrollbar { display: none; }
 .reel-snap > * {
@@ -217,8 +235,85 @@ body {
 .h-snap > * { scroll-snap-align: start; }
 
 /* Confetti-light dots */
-@keyframes drift {
-    0% { transform: translate(0, 0); opacity: 0; }
-    10% { opacity: 1; }
-    100% { transform: translate(var(--dx), var(--dy)); opacity: 0; }
+/* ========================================================
+   LIGHT SECTION VARIANT — editorial cream/ivory blocks
+   Used by Persona, MusicUniverse, Collaborations, Timeline,
+   BookingForm, FanCommunity to alternate with dark sections.
+   ======================================================== */
+.section-light {
+    background: #F3F2EE;
+    color: #0A0A0C;
+    position: relative;
+}
+.section-light::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(900px circle at 12% 10%, rgba(255, 94, 0, 0.06), transparent 60%),
+        radial-gradient(700px circle at 90% 80%, rgba(255, 94, 0, 0.04), transparent 60%);
+    pointer-events: none;
+}
+
+/* Invert ivory text → near-black */
+.section-light .text-\[\#F3F2EE\] { color: #0A0A0C !important; }
+.section-light .text-\[\#F3F2EE\]\/85 { color: rgba(10, 10, 12, 0.85) !important; }
+.section-light .text-\[\#F3F2EE\]\/80 { color: rgba(10, 10, 12, 0.80) !important; }
+.section-light .text-\[\#F3F2EE\]\/75 { color: rgba(10, 10, 12, 0.75) !important; }
+.section-light .text-\[\#F3F2EE\]\/70 { color: rgba(10, 10, 12, 0.70) !important; }
+.section-light .text-\[\#F3F2EE\]\/65 { color: rgba(10, 10, 12, 0.65) !important; }
+.section-light .text-\[\#F3F2EE\]\/55 { color: rgba(10, 10, 12, 0.55) !important; }
+.section-light .text-\[\#F3F2EE\]\/45 { color: rgba(10, 10, 12, 0.45) !important; }
+.section-light .text-\[\#F3F2EE\]\/40 { color: rgba(10, 10, 12, 0.40) !important; }
+.section-light .text-\[\#F3F2EE\]\/35 { color: rgba(10, 10, 12, 0.35) !important; }
+.section-light .text-\[\#F3F2EE\]\/30 { color: rgba(10, 10, 12, 0.30) !important; }
+
+/* Overline tone */
+.section-light .overline { color: rgba(10, 10, 12, 0.55) !important; }
+
+/* Glass becomes light-on-light frosted */
+.section-light .glass {
+    background: rgba(10, 10, 12, 0.035) !important;
+    border-color: rgba(10, 10, 12, 0.08) !important;
+}
+.section-light .glass-strong {
+    background: rgba(10, 10, 12, 0.05) !important;
+    border-color: rgba(10, 10, 12, 0.12) !important;
+}
+
+/* Borders */
+.section-light [class*="border-white/"] {
+    border-color: rgba(10, 10, 12, 0.12) !important;
+}
+
+/* Placeholders in light variant inputs */
+.section-light input::placeholder,
+.section-light textarea::placeholder {
+    color: rgba(10, 10, 12, 0.4) !important;
+}
+
+/* Card lift edge */
+.section-light .card-lift:hover {
+    border-color: rgba(255, 94, 0, 0.6) !important;
+}
+
+/* Booking form input borders in light variant */
+.section-light input,
+.section-light textarea,
+.section-light button[type="button"] {
+    color: #0A0A0C;
+}
+.section-light .border-b.border-white\/15 {
+    border-bottom-color: rgba(10, 10, 12, 0.18) !important;
+}
+
+/* Lift the section above body grain */
+.section-light > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Soften vignette over light sections */
+.section-light .vignette-mask {
+    background: radial-gradient(ellipse at center, transparent 60%, rgba(243, 242, 238, 0.95) 100%);
 }

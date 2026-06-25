@@ -42,7 +42,7 @@ const Navigation = () => {
       <div className="mx-auto max-w-[1440px] px-6 md:px-10">
         <div
           className={`flex items-center justify-between transition-all duration-500 rounded-full ${
-            scrolled ? "glass-strong px-5 py-2.5" : "px-2"
+            scrolled ? "nav-glass-dark px-5 py-2.5" : "px-2"
           }`}
         >
           <button

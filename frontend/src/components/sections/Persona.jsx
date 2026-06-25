@@ -14,7 +14,7 @@ const Persona = () => {
       data-testid={PERSONA.root}
       id="persona"
       ref={ref}
-      className="relative py-28 md:py-36 overflow-hidden"
+      className="section-light relative py-28 md:py-36 overflow-hidden"
     >
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 mb-14 md:mb-20">
         <Reveal>

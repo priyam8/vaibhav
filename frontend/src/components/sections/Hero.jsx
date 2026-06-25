@@ -45,8 +45,8 @@ const Hero = () => {
             }}
           />
         ))}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#030305] via-[#030305]/65 to-[#030305]/35" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#030305] via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#030305] via-[#030305]/45 to-[#030305]/15" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#030305]/85 via-transparent to-transparent" />
       </motion.div>
 
       <Particles count={42} className="z-[1]" />

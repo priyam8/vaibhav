@@ -67,7 +67,7 @@ const BookingForm = () => {
     <section
       data-testid={BOOKING.root}
       id="booking"
-      className="relative py-28 md:py-36 px-6 md:px-12"
+      className="section-light relative py-28 md:py-36 px-6 md:px-12"
     >
       <div className="max-w-[1440px] mx-auto">
         <div className="grid lg:grid-cols-12 gap-10 md:gap-16 items-start">

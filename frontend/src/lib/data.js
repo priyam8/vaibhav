@@ -12,37 +12,46 @@ export const ARTIST = {
   managementEmail: "bookings@vaibhavkundra.com",
 };
 
+// Real Vaibhav Kundra portraits (editorial fashion)
+export const PORTRAITS = {
+  paisleyPink: "https://customer-assets.emergentagent.com/job_music-collective-14/artifacts/3k2wdi2b_17146264774572554.webp",
+  beachWhite: "https://customer-assets.emergentagent.com/job_music-collective-14/artifacts/1a60c0hj_17146264771569748.webp",
+  tieDye: "https://customer-assets.emergentagent.com/job_music-collective-14/artifacts/ph9fge0d_17146264769010417.webp",
+  floralFit: "https://customer-assets.emergentagent.com/job_music-collective-14/artifacts/phgfxcxp_1714626477681577.webp",
+};
+
 export const HERO_VISUALS = [
-  "https://images.unsplash.com/photo-1780703913917-c605a6f260d1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxjaW5lbWF0aWMlMjBzdGFnZSUyMHNtb2tlJTIwbGlnaHRzfGVufDB8fHx8MTc4MjM3NTM1N3ww&ixlib=rb-4.1.0&q=85",
-  "https://images.pexels.com/photos/7806499/pexels-photo-7806499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=1400",
-  "https://images.unsplash.com/photo-1694720274936-298495c4dc8a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwyfHxtYWxlJTIwc2luZ2VyJTIwcGVyZm9ybWluZyUyMGNvbmNlcnQlMjBkYXJrfGVufDB8fHx8MTc4MjM3NTM1N3ww&ixlib=rb-4.1.0&q=85",
+  PORTRAITS.beachWhite,
+  PORTRAITS.paisleyPink,
+  PORTRAITS.floralFit,
+  PORTRAITS.tieDye,
 ];
 
 export const PERSONAS = [
   {
     title: "Artist",
     blurb: "Songwriting from the soul — Hindi, Punjabi & cinematic pop.",
-    img: "https://images.unsplash.com/photo-1694720274936-298495c4dc8a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwyfHxtYWxlJTIwc2luZ2VyJTIwcGVyZm9ybWluZyUyMGNvbmNlcnQlMjBkYXJrfGVufDB8fHx8MTc4MjM3NTM1N3ww&ixlib=rb-4.1.0&q=85",
+    img: PORTRAITS.beachWhite,
   },
   {
     title: "Performer",
     blurb: "Live energy that translates from stages to stadiums.",
-    img: "https://images.pexels.com/photos/7806499/pexels-photo-7806499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=900",
+    img: PORTRAITS.floralFit,
   },
   {
     title: "Creator",
     blurb: "Reels, music videos & shorts engineered to travel.",
-    img: "https://images.pexels.com/photos/16158304/pexels-photo-16158304.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=900",
+    img: PORTRAITS.tieDye,
   },
   {
     title: "Influencer",
     blurb: "Fashion-forward presence with editorial sensibilities.",
-    img: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjByZWNvcmRpbmclMjBzdHVkaW8lMjBtaWNyb3Bob25lfGVufDB8fHx8MTc4MjM3NTM1N3ww&ixlib=rb-4.1.0&q=85",
+    img: PORTRAITS.paisleyPink,
   },
   {
     title: "Storyteller",
     blurb: "Lyrical worlds woven for the diaspora generation.",
-    img: "https://images.pexels.com/photos/10168230/pexels-photo-10168230.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=900",
+    img: PORTRAITS.beachWhite,
   },
 ];
 
@@ -125,25 +134,13 @@ export const VIDEOS = [
 ];
 
 export const REELS = [
+  { caption: "Fit check — paisley nights.", img: PORTRAITS.paisleyPink },
+  { caption: "On the coast. New visual loading.", img: PORTRAITS.beachWhite },
+  { caption: "Color story. Stage energy.", img: PORTRAITS.tieDye },
+  { caption: "Set vibe before the show.", img: PORTRAITS.floralFit },
   {
     caption: "Backstage. Lights up in 3.",
     img: "https://images.pexels.com/photos/16158304/pexels-photo-16158304.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1200&w=720",
-  },
-  {
-    caption: "Studio nights — new sound loading.",
-    img: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjByZWNvcmRpbmclMjBzdHVkaW8lMjBtaWNyb3Bob25lfGVufDB8fHx8MTc4MjM3NTM1N3ww&ixlib=rb-4.1.0&q=85",
-  },
-  {
-    caption: "Crowd that sang every word.",
-    img: "https://images.pexels.com/photos/7806499/pexels-photo-7806499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1200&w=720",
-  },
-  {
-    caption: "Fit check before the festival.",
-    img: "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=720&q=80",
-  },
-  {
-    caption: "New visual. Coming soon.",
-    img: "https://images.unsplash.com/photo-1604079628040-94301bb21b91?auto=format&fit=crop&w=720&q=80",
   },
 ];
 
