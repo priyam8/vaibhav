@@ -1,0 +1,181 @@
+{
+  "theme": "Dark",
+  "archetype": "5 - Luxury (Cinematic & Moody)",
+  "mood": "Indian global artist meets luxury performance brand. Apple event page + Travis Scott concert visuals + Spotify Wrapped + Awwwards storytelling. Minimal but highly cinematic.",
+  "colors": {
+    "background": "#030305",
+    "surface_dark": "#0A0A0C",
+    "surface_glass": "rgba(255, 255, 255, 0.03)",
+    "border_glass": "rgba(255, 255, 255, 0.08)",
+    "primary": "#FF5E00",
+    "accent_ember_amber": "#FF5E00",
+    "accent_oxblood": "#4A0A18",
+    "accent_blue_steel": "#3B4D61",
+    "text_ivory_bone": "#F3F2EE",
+    "text_muted": "#A1A1AA"
+  },
+  "typography": {
+    "heading_font": "Playfair Display",
+    "subheading_font": "Outfit",
+    "body_font": "Manrope",
+    "rules": [
+      "BANNED FONTS: Inter, Roboto, Space Grotesk.",
+      "Headings (>32px) MUST use 'tracking-tighter'.",
+      "Overlines MUST be uppercase, tiny, wide spacing ('tracking-[0.2em]').",
+      "Use fluid typography for massive headers ('text-5xl md:text-6xl+').",
+      "Line height: 'leading-none' for headers, 'leading-relaxed' for body text."
+    ]
+  },
+  "layout_and_spacing": {
+    "system": "Generous spacing. Use p-8, p-16, p-24, p-32.",
+    "glassmorphism": "The Crystal Apple Variant. High blur ('backdrop-blur-2xl'), 'bg-white/5', 1px inner stroke ('border-white/10'), 'backdrop-saturate-150'.",
+    "texture": "Implement a global subtle SVG noise/grain overlay ('mix-blend-overlay', opacity 15%) to kill digital flatness."
+  },
+  "motion_and_interactions": {
+    "library": "framer-motion (v11)",
+    "rules": [
+      "No GSAP or Lenis. Use Framer Motion + CSS for parallax and scroll-linked animations.",
+      "Staggered entrance animations for grids/lists.",
+      "Magnetic button hover effects (wrap CTA in a motion.div that tracks mouse position).",
+      "Ambient particle systems in Hero and Final CTA (can use Framer Motion or lightweight CSS particles).",
+      "Dynamic masking reveals on scroll."
+    ]
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "name": "Hero",
+      "description": "Full-viewport cinematic looping video montage, grain/glow/blur.",
+      "elements": ["'VAIBHAV KUNDRA — Singer • Performer • Songwriter'", "CTAs: Book for Concerts / Brand Collaborations / Listen Now"],
+      "behavior": "Collapses on scroll with cinematic zoom-out parallax."
+    },
+    {
+      "id": "persona",
+      "name": "Persona",
+      "description": "Horizontal scroll cards: Artist, Performer, Creator, Influencer, Storyteller.",
+      "behavior": "Magnetic hover, z-depth emergence. Horizontal scrolling container."
+    },
+    {
+      "id": "music_universe",
+      "name": "Music Universe",
+      "description": "Spotify-inspired discography: Paagal, Sajna Ve, Bajrang Baan, Tera Hua, Sorry.",
+      "elements": ["Vinyl rotation", "Waveform animation", "Hover preview", "Embedded streaming links"]
+    },
+    {
+      "id": "music_videos",
+      "name": "Music Videos",
+      "description": "Netflix-style grid with cinematic hover.",
+      "behavior": "Trailer auto-play on hover, heavy backdrop-blur surrounding the hovered card."
+    },
+    {
+      "id": "reels_viral",
+      "name": "Reels / Viral Content",
+      "description": "Instagram-style vertical reels.",
+      "behavior": "CSS scroll-snap-y mandatory scrolling."
+    },
+    {
+      "id": "podcast_media",
+      "name": "Podcast/Media",
+      "description": "Dark studio vibe.",
+      "elements": ["Waveform visuals", "Animated voice bars"]
+    },
+    {
+      "id": "collaborations",
+      "name": "Collaborations",
+      "description": "Premium horizontal marquee of brand/fashion/artist collabs.",
+      "behavior": "Infinite smooth scroll using framer-motion or CSS animation. CTA 'Work with Vaibhav'."
+    },
+    {
+      "id": "live_booking",
+      "name": "Live Booking Engine",
+      "description": "Premium booking form.",
+      "elements": ["Fields: Name, Company, Event type, Budget, Date, Location, Audience size", "WhatsApp CTA"],
+      "behavior": "Posts to FastAPI `/api/bookings`. Encased in high-end glassmorphism card."
+    },
+    {
+      "id": "timeline",
+      "name": "Performance Timeline",
+      "description": "Interactive vertical journey of milestones.",
+      "behavior": "Staggered reveal on scroll, alternating left/right layout."
+    },
+    {
+      "id": "social_proof",
+      "name": "Social Proof",
+      "description": "Animated count-up metrics (followers, monthly listeners, reach, views).",
+      "behavior": "Framer motion animate values from 0 to target when in view."
+    },
+    {
+      "id": "fan_community",
+      "name": "Fan Community",
+      "description": "UGC masonry grid wall with testimonials.",
+      "layout": "CSS columns or grid-based masonry."
+    },
+    {
+      "id": "final_cta",
+      "name": "Final CTA",
+      "description": "Big cinematic close.",
+      "elements": ["'Bring Vaibhav to Your Stage'", "Book/Collaborate/Advertise/Management buttons", "Crowd lights/confetti particles."]
+    }
+  ],
+  "image_urls": [
+    {
+      "category": "hero_background",
+      "url": "https://images.unsplash.com/photo-1780703913917-c605a6f260d1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxjaW5lbWF0aWMlMjBzdGFnZSUyMHNtb2tlJTIwbGlnaHRzfGVufDB8fHx8MTc4MjM3NTM1N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Vibrant stage lights illuminating a concert crowd. Deep cinematic colors."
+    },
+    {
+      "category": "persona_portraits",
+      "url": "https://images.pexels.com/photos/7806499/pexels-photo-7806499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Silhouette of a singer on stage with a microphone, spotlight."
+    },
+    {
+      "category": "persona_portraits",
+      "url": "https://images.unsplash.com/photo-1694720274936-298495c4dc8a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwyfHxtYWxlJTIwc2luZ2VyJTIwcGVyZm9ybWluZyUyMGNvbmNlcnQlMjBkYXJrfGVufDB8fHx8MTc4MjM3NTM1N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Man standing in front of a spotlight on a stage."
+    },
+    {
+      "category": "music_universe_fallback",
+      "url": "https://images.pexels.com/photos/10168230/pexels-photo-10168230.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Two male musicians performing with dramatic lighting."
+    },
+    {
+      "category": "podcast_studio",
+      "url": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjByZWNvcmRpbmclMjBzdHVkaW8lMjBtaWNyb3Bob25lfGVufDB8fHx8MTc4MjM3NTM1N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Black and silver luxury microphone in a dark studio setting."
+    },
+    {
+      "category": "urban_nightlife_reels",
+      "url": "https://images.pexels.com/photos/16158304/pexels-photo-16158304.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Cinematic urban street scene at night with neon."
+    }
+  ],
+  "components": {
+    "ui_libraries": [
+      "lucide-react (icons)",
+      "framer-motion (motion)",
+      "@radix-ui/react-slot (for custom components)"
+    ],
+    "shadcn_customizations": "Limit Shadcn Card usage. Go cardless or use pure glassmorphism. For forms, use heavily customized Shadcn Inputs with no background, just an underline ('border-b') and high padding."
+  },
+  "data_testid_conventions": {
+    "rules": [
+      "All interactive elements MUST have a data-testid.",
+      "Use kebab-case and role-based naming."
+    ],
+    "examples": [
+      "data-testid='hero-book-concerts-button'",
+      "data-testid='booking-form-submit-button'",
+      "data-testid='music-video-card'",
+      "data-testid='booking-name-input'"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "You are building a single-page React app (React 19). Do not use Next.js.",
+    "Do not use generic UI look. Emulate a luxury cinematic experience.",
+    "Ensure the booking form sends a POST request to '/api/bookings'.",
+    "Use Framer Motion to build scroll-triggered reveal animations.",
+    "Set a fixed grain noise overlay over the entire application wrapper.",
+    "Apply 'data-testid' to all buttons, inputs, and major section wrappers.",
+    "Use standard `.js`/`.jsx` files. Tailwind is configured."
+  ]
+}
