@@ -123,6 +123,7 @@ const BookingForm = () => {
             <motion.form
               data-testid={BOOKING.form}
               onSubmit={submit}
+              noValidate
               className="glass-strong rounded-[28px] p-7 md:p-12"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
